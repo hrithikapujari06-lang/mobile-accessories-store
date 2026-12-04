@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Cart | GadgetNest</title>
+  <meta name="description" content="Review the items in your cart, apply coupons and proceed to checkout.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cart">
+  <div id="site-header"></div>
+  <section class="page-hero"><div class="container">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Cart</li></ol></nav>
+    <h1>Shopping Cart</h1></div></section>
+  <main class="section"><div class="container"><div class="row g-4">
+    <div class="col-lg-8">
+      <div class="d-flex justify-content-between align-items-center mb-3"><h4 class="mb-0">Cart items</h4><span class="text-muted" id="cartCount"></span></div>
+      <div id="cartItems"></div>
+      <div id="savedWrap" class="mt-4 d-none"><h5 class="mb-3"><i class="bi bi-bookmark-heart"></i> Saved for later</h5><div id="savedItems"></div></div>
+    </div>
+    <div class="col-lg-4"><div class="summary-card sticky d-none" id="cartSummary"></div></div>
+  </div></div></main>
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

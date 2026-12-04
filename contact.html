@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | GadgetNest</title>
+  <meta name="description" content="Get in touch with the GadgetNest support team.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+  <section class="page-hero"><div class="container">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Contact Us</li></ol></nav>
+    <h1>Contact Us</h1></div></section>
+  <main class="section"><div class="container"><div class="row g-4">
+    <div class="col-lg-5">
+      <div class="contact-box"><i class="bi bi-geo-alt"></i><div><strong>Address</strong><div class="text-muted">GadgetNest HQ, Pune, Maharashtra, India</div></div></div>
+      <div class="contact-box"><i class="bi bi-telephone"></i><div><strong>Phone</strong><div class="text-muted">+91 98765 43210 (Mon-Sat, 9am-7pm)</div></div></div>
+      <div class="contact-box"><i class="bi bi-envelope"></i><div><strong>Email</strong><div class="text-muted">support@gadgetnest.in</div></div></div>
+      <div class="contact-box"><i class="bi bi-clock"></i><div><strong>Support hours</strong><div class="text-muted">We reply within 24 hours</div></div></div>
+    </div>
+    <div class="col-lg-7"><div class="step-card"><h5>Send us a message</h5>
+      <form id="contactForm" novalidate><div class="row g-3">
+        <div class="col-md-6"><label class="form-label" for="cname">Your Name</label><input class="form-control" id="cname" name="name"><div class="invalid-feedback">Please enter your name.</div></div>
+        <div class="col-md-6"><label class="form-label" for="cemail">Email</label><input class="form-control" id="cemail" name="email" type="email"><div class="invalid-feedback">Enter a valid email.</div></div>
+        <div class="col-md-6"><label class="form-label" for="cphone">Mobile (optional)</label><input class="form-control" id="cphone" name="phone" inputmode="numeric" maxlength="10"><div class="invalid-feedback">Enter a valid 10-digit mobile number.</div></div>
+        <div class="col-md-6"><label class="form-label" for="csubject">Subject</label><input class="form-control" id="csubject" name="subject"><div class="invalid-feedback">Please enter a subject.</div></div>
+        <div class="col-12"><label class="form-label" for="cmsg">Message</label><textarea class="form-control" id="cmsg" name="message" rows="5"></textarea><div class="invalid-feedback">Message should be at least 10 characters.</div></div>
+        <div class="col-12"><button class="btn btn-primary btn-lg" type="submit"><i class="bi bi-send"></i> Send Message</button></div>
+      </div></form></div></div>
+  </div></div></main>
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
